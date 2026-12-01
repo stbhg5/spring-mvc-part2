@@ -30,6 +30,7 @@
     <a href="https://stbhg5.tistory.com/1321">입력 폼 처리</a><br/>
     <a href="https://stbhg5.tistory.com/1325">요구사항 추가</a><br/>
     <a href="https://stbhg5.tistory.com/1328">체크 박스 - 단일1</a><br/>
+    <a href="https://stbhg5.tistory.com/1331">체크 박스 - 단일2</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
