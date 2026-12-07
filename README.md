@@ -36,8 +36,8 @@
     <a href="https://stbhg5.tistory.com/1342">셀렉트 박스</a><br/>
     <br/><br/>
 
-<h2><h2/>
-    <a href=""></a><br/>
+<h2>3. 메시지, 국제화<h2/>
+    <a href="https://stbhg5.tistory.com/1348">프로젝트 설정</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
