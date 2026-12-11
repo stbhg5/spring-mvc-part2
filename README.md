@@ -40,6 +40,7 @@
     <a href="https://stbhg5.tistory.com/1348">프로젝트 설정</a><br/>
     <a href="https://stbhg5.tistory.com/1352">메시지, 국제화 소개</a><br/>
     <a href="https://stbhg5.tistory.com/1355">스프링 메시지 소스 설정</a><br/>
+    <a href="https://stbhg5.tistory.com/1358">스프링 메시지 소스 사용</a><br/>
     <a href=""></a><br/>
     <br/><br/>
 
